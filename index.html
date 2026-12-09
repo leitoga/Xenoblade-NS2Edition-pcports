@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a10">
+  <meta name="description" content="Xenoblade Chronicles PC ports: 4K, 60 FPS, Linux and Windows, with save and mod managers.">
+  <title>Xenoblade PC Ports — The journey goes on</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-active-theme="home">
+  <header class="topbar" id="topbar">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <a class="wordmark" href="#home" aria-label="Xenoblade PC Ports, home">
+      <span class="wordmark-mark" aria-hidden="true"><span>X</span></span>
+      <span class="wordmark-text">XENOBLADE <b>PC PORTS</b></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#xc1" data-theme-link="xc1">XC1</a>
+      <a href="#xcx" data-theme-link="xcx">XCX</a>
+      <a href="#xc2" data-theme-link="xc2">XC2</a>
+      <a href="#xc3" data-theme-link="xc3">XC3</a>
+      <div class="language-switch" role="group" aria-label="Language">
+        <button class="lang-button is-active" type="button" data-language="en" aria-pressed="true">EN</button>
+        <button class="lang-button" type="button" data-language="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="nav-cta" href="#features" data-i18n="navFeatures">Features <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" data-theme="home" style="--scene:url('assets/home-bg.png')">
+      <div class="hero-slider" aria-hidden="true">
+        <img class="is-active" src="assets/home-slide-1.png" alt="">
+        <img src="assets/home-slide-2.png" alt="">
+        <img src="assets/home-slide-3.png" alt="">
+        <img src="assets/home-slide-4.png" alt="">
+        <img src="assets/home-slide-5.png" alt="">
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow reveal-hero">
+          <span class="badge-diamond" aria-hidden="true"></span>
+          <span data-i18n="heroEyebrow">FOUR ADVENTURES · A NEW WAY TO PLAY</span>
+        </p>
+        <h1 class="reveal-hero" data-i18n="heroTitle">THE JOURNEY<br><em>GOES ON.</em></h1>
+        <p class="hero-lede reveal-hero" data-i18n="heroLede">The worlds of Xenoblade come to PC. Lose yourself in them all over again, with more control over how you play.</p>
+        <div class="hero-actions reveal-hero">
+          <a class="pill-btn pill-primary" href="#xc1">
+            <span data-i18n="explorePorts">Explore the ports</span>
+            <span class="btn-arrow" aria-hidden="true">↓</span>
+          </a>
+          <a class="pill-btn pill-ghost" href="#features">
+            <span data-i18n="seeFeatures">See the features</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="hero-proof reveal-hero">
+          <span class="proof-pill" data-i18n="fourGames">4 GAMES</span>
+          <span class="proof-pill">4K · 60 FPS</span>
+          <span class="proof-pill">LINUX + WINDOWS</span>
+        </div>
+      </div>
+
+      <div class="hero-side-note" aria-hidden="true">
+        <span id="hero-slide-counter">01 / 05</span>
+        <span data-i18n="sagaOnPc">THE SAGA ON PC</span>
+      </div>
+
+      <div class="hero-slide-indicators" role="tablist" aria-label="Hero slides">
+        <button class="slide-dot is-active" type="button" data-slide="0" aria-label="Slide 1" aria-selected="true"><i></i></button>
+        <button class="slide-dot" type="button" data-slide="1" aria-label="Slide 2" aria-selected="false"><i></i></button>
+        <button class="slide-dot" type="button" data-slide="2" aria-label="Slide 3" aria-selected="false"><i></i></button>
+        <button class="slide-dot" type="button" data-slide="3" aria-label="Slide 4" aria-selected="false"><i></i></button>
+        <button class="slide-dot" type="button" data-slide="4" aria-label="Slide 5" aria-selected="false"><i></i></button>
+      </div>
+
+      <a class="scroll-cue" href="#xc1">
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span data-i18n="scrollExplore">SCROLL TO EXPLORE</span>
+      </a>
+    </section>
+
+    <!-- XC1 — Monado Cyan Glass Installer Theme -->
+    <section class="game-section game-xc1 layout-left" id="xc1" data-theme="xc1" style="--scene:url('assets/xc1-bg.png')">
+      <div class="section-bg" aria-hidden="true"></div>
+      <div class="section-wash" aria-hidden="true"></div>
+      <div class="section-shell">
+        <div class="section-header-bar reveal">
+          <div class="section-index">01 <span>/ 04</span></div>
+          <div class="installer-chip">
+            <span class="chip-dot" aria-hidden="true"></span>
+            <span>XENOBLADE CHRONICLES — DEFINITIVE EDITION</span>
+          </div>
+        </div>
+
+        <div class="game-hero-grid">
+          <div class="game-art reveal">
+            <div class="logo-aura" aria-hidden="true"></div>
+            <img src="assets/xc1-logo.png" alt="Xenoblade Chronicles Definitive Edition — XC1 port logo" loading="lazy">
+          </div>
+
+          <div class="game-copy glass-panel reveal">
+            <div class="desc-badge">
+              <span class="badge-diamond" aria-hidden="true"></span>
+              <span data-i18n="xc1Eyebrow">DEFINITIVE EDITION</span>
+            </div>
+            <h2 data-i18n="xc1Title">A WORLD<br><em>AWAKENS.</em></h2>
+            <p class="game-lede" data-i18n="xc1Copy">Upon the bodies of two titans lies a world waiting to be explored. Wield the Monado and rediscover where the adventure began.</p>
+            <div class="game-tags">
+              <span class="tag-pill">4K NATIVE</span>
+              <span class="tag-pill">60 FPS</span>
+              <span class="tag-pill">LINUX · WINDOWS</span>
+            </div>
+            <div class="download-actions" data-repo="leitoga/XC1-PC-PORT">
+              <a class="dl-btn dl-linux" href="https://github.com/leitoga/XC1-PC-PORT/releases/latest" target="_blank" rel="noopener noreferrer" data-platform="linux">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadLinux">Download for Linux</span>
+                  <span class="dl-sub" data-release-meta data-i18n="latestRelease">Latest release</span>
+                </span>
+              </a>
+              <a class="dl-btn dl-windows is-soon" href="#xc1" aria-disabled="true" data-platform="windows">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5zm8.6-1.3L21 3v8.5h-9.4V4.2zM3 12.6h7.5v7.1L3 18.6v-6zm8.6 0H21V21l-9.4-1.3v-7.1z"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadWindows">Download for Windows</span>
+                  <span class="dl-sub" data-release-meta data-i18n="comingSoon">Coming soon</span>
+                </span>
+              </a>
+            </div>
+            <a class="secondary-link" href="#features">
+              <span data-i18n="discoverFeatures">Discover the features</span>
+              <b aria-hidden="true">↗</b>
+            </a>
+          </div>
+        </div>
+
+        <div class="game-details glass-panel reveal" data-i18n="xc1Details">
+          <div class="details-head">
+            <span class="badge-diamond" aria-hidden="true"></span>
+            <h3>PORT FEATURES</h3>
+          </div>
+          <ul>
+            <li>4K at 60 FPS</li>
+            <li>NVIDIA DLSS 4 and AMD FSR 3.1</li>
+            <li>Smooth gameplay, without stutter</li>
+            <li>In-game options menu</li>
+            <li>Choose your in-game language</li>
+            <li>Save manager: back up, restore, and import</li>
+            <li>Mod manager</li>
+            <li>Easy installer with a desktop shortcut</li>
+            <li>Automatic updates</li>
+            <li>Requires your own copy of the game</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- XCX — Dark Taupe + Luminous Emerald Glass Installer Theme -->
+    <section class="game-section game-xcx layout-right" id="xcx" data-theme="xcx" style="--scene:url('assets/xcx-bg.png')">
+      <div class="section-bg" aria-hidden="true"></div>
+      <div class="section-wash" aria-hidden="true"></div>
+      <div class="section-shell">
+        <div class="section-header-bar reveal">
+          <div class="section-index">02 <span>/ 04</span></div>
+          <div class="installer-chip">
+            <span class="chip-dot" aria-hidden="true"></span>
+            <span>XENOBLADE CHRONICLES X — DEFINITIVE EDITION</span>
+          </div>
+        </div>
+
+        <div class="game-hero-grid">
+          <div class="game-art reveal">
+            <div class="logo-aura" aria-hidden="true"></div>
+            <img src="assets/xcx-logo.png" alt="Xenoblade Chronicles X Definitive Edition — XCX port logo" loading="lazy">
+          </div>
+
+          <div class="game-copy glass-panel reveal">
+            <div class="desc-badge">
+              <span class="badge-diamond" aria-hidden="true"></span>
+              <span data-i18n="definitiveEdition">DEFINITIVE EDITION</span>
+            </div>
+            <h2 data-i18n="xcxTitle">A PLANET<br><em>WITHOUT BORDERS.</em></h2>
+            <p class="game-lede" data-i18n="xcxCopy">Humanity, survival, and exploration on Mira. Leave New Los Angeles behind and find your place on a vast, untamed planet.</p>
+            <div class="game-tags">
+              <span class="tag-pill">4K NATIVE</span>
+              <span class="tag-pill">60 FPS</span>
+              <span class="tag-pill">LINUX · WINDOWS</span>
+            </div>
+            <div class="download-actions" data-repo="leitoga/XCX-PC-PORT">
+              <a class="dl-btn dl-linux" href="https://github.com/leitoga/XCX-PC-PORT/releases/latest" target="_blank" rel="noopener noreferrer" data-platform="linux">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadLinux">Download for Linux</span>
+                  <span class="dl-sub" data-release-meta data-i18n="latestRelease">Latest release</span>
+                </span>
+              </a>
+              <a class="dl-btn dl-windows is-soon" href="#xcx" aria-disabled="true" data-platform="windows">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5zm8.6-1.3L21 3v8.5h-9.4V4.2zM3 12.6h7.5v7.1L3 18.6v-6zm8.6 0H21V21l-9.4-1.3v-7.1z"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadWindows">Download for Windows</span>
+                  <span class="dl-sub" data-release-meta data-i18n="comingSoon">Coming soon</span>
+                </span>
+              </a>
+            </div>
+            <a class="secondary-link" href="#features">
+              <span data-i18n="discoverFeatures">Discover the features</span>
+              <b aria-hidden="true">↗</b>
+            </a>
+          </div>
+        </div>
+
+        <div class="xcx-gallery reveal" aria-label="Xenoblade X customization options">
+          <figure class="xcx-gallery-card glass-panel" tabindex="0" role="button" aria-label="Zoom outfit options">
+            <div class="gallery-frame">
+              <img src="assets/xcx-customization.png" data-en-src="assets/xcx-customization.png" data-es-src="assets/xcx-customization-es.png" data-i18n-alt="xcxGalleryOneAlt" alt="Xenoblade X outfit options: Normal, Ultra Censored Mod, and Uncensored" loading="lazy">
+            </div>
+            <figcaption>
+              <span class="cap-title"><i class="badge-diamond" aria-hidden="true"></i><span data-i18n="xcxGalleryOne">OUTFIT OPTIONS</span></span>
+              <span class="zoom-hint" data-i18n="clickZoom">Click to expand ⤢</span>
+            </figcaption>
+          </figure>
+
+          <figure class="xcx-gallery-card glass-panel" tabindex="0" role="button" aria-label="Zoom bust size edit options">
+            <div class="gallery-frame">
+              <img src="assets/xcx-bust-size.png" data-en-src="assets/xcx-bust-size.png" data-es-src="assets/xcx-bust-size-es.png" data-i18n-alt="xcxGalleryTwoAlt" alt="Xenoblade X bust size edit options" loading="lazy">
+            </div>
+            <figcaption>
+              <span class="cap-title"><i class="badge-diamond" aria-hidden="true"></i><span data-i18n="xcxGalleryTwo">BUST SIZE EDIT OPTIONS</span></span>
+              <span class="zoom-hint" data-i18n="clickZoom">Click to expand ⤢</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="game-details glass-panel reveal" data-i18n="xcxDetails">
+          <div class="details-head">
+            <span class="badge-diamond" aria-hidden="true"></span>
+            <h3>PORT FEATURES</h3>
+          </div>
+          <ul>
+            <li>4K at 60 FPS</li>
+            <li>NVIDIA DLSS 4 and AMD FSR 3.1</li>
+            <li>Smooth gameplay, without stutter</li>
+            <li>In-game options menu</li>
+            <li>Bust size editor, as in the original game</li>
+            <li>Included mods: “Uncensored” and “Ultra Censored”</li>
+            <li>Save manager: back up, restore, and import</li>
+            <li>Mod manager</li>
+            <li>Easy installer with a desktop shortcut</li>
+            <li>Automatic updates</li>
+            <li>Requires your own copy of the game</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- XC2 — Pyra Crimson + Aegis Emerald Accents Installer Theme -->
+    <section class="game-section game-xc2 layout-left" id="xc2" data-theme="xc2" style="--scene:url('assets/xc2-bg.png')">
+      <div class="section-bg" aria-hidden="true"></div>
+      <div class="section-wash" aria-hidden="true"></div>
+      <div class="section-shell">
+        <div class="section-header-bar reveal">
+          <div class="section-index">03 <span>/ 04</span></div>
+          <div class="installer-chip">
+            <span class="chip-dot" aria-hidden="true"></span>
+            <span>XENOBLADE CHRONICLES 2</span>
+          </div>
+        </div>
+
+        <div class="game-hero-grid">
+          <div class="game-art reveal">
+            <div class="logo-aura" aria-hidden="true"></div>
+            <img src="assets/xc2-logo.png" alt="Xenoblade Chronicles 2 — XC2 port logo" loading="lazy">
+          </div>
+
+          <div class="game-copy glass-panel reveal">
+            <div class="desc-badge">
+              <span class="badge-diamond" aria-hidden="true"></span>
+              <span data-i18n="xc2Eyebrow">AN ADVENTURE AMONG TITANS</span>
+            </div>
+            <h2 data-i18n="xc2Title">THE SKY<br><em>IS THE LIMIT.</em></h2>
+            <p class="game-lede" data-i18n="xc2Copy">Sail the Cloud Sea with Rex and Pyra. Every Titan holds a story, and every horizon calls you onward.</p>
+            <div class="game-tags">
+              <span class="tag-pill">4K NATIVE</span>
+              <span class="tag-pill">60 FPS</span>
+              <span class="tag-pill">LINUX · WINDOWS</span>
+              <span class="tag-pill is-highlight" data-i18n="langModTag">✦ LANGUAGE MOD INCLUDED</span>
+            </div>
+            <div class="download-actions" data-repo="leitoga/XC2-PC-PORT">
+              <a class="dl-btn dl-linux" href="https://github.com/leitoga/XC2-PC-PORT/releases/latest" target="_blank" rel="noopener noreferrer" data-platform="linux">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadLinux">Download for Linux</span>
+                  <span class="dl-sub" data-release-meta data-i18n="latestRelease">Latest release</span>
+                </span>
+              </a>
+              <a class="dl-btn dl-windows is-soon" href="#xc2" aria-disabled="true" data-platform="windows">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5zm8.6-1.3L21 3v8.5h-9.4V4.2zM3 12.6h7.5v7.1L3 18.6v-6zm8.6 0H21V21l-9.4-1.3v-7.1z"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadWindows">Download for Windows</span>
+                  <span class="dl-sub" data-release-meta data-i18n="comingSoon">Coming soon</span>
+                </span>
+              </a>
+            </div>
+            <a class="secondary-link" href="#features">
+              <span data-i18n="discoverFeatures">Discover the features</span>
+              <b aria-hidden="true">↗</b>
+            </a>
+          </div>
+        </div>
+
+        <div class="game-details glass-panel reveal" data-i18n="xc2Details">
+          <div class="lang-mod-spotlight">
+            <div class="spotlight-top">
+              <span class="spotlight-badge"><span class="badge-diamond" aria-hidden="true"></span>INCLUDED LANGUAGE MOD</span>
+              <span class="spotlight-meta">LATAM SPANISH · ORIGINAL JP NAMES</span>
+            </div>
+            <h4 class="spotlight-title">Latin American Spanish Retranslation</h4>
+            <p class="spotlight-desc">Built right into the installer’s Mod Manager: a full Latin American Spanish retranslation closer to the original Japanese script, restoring original character, Blade, and Titan names.</p>
+            <div class="subpanels-grid">
+              <div class="name-map">
+                <h4><span class="badge-diamond" aria-hidden="true"></span>ORIGINAL NAMES IN THE MOD</h4>
+                <table>
+                  <thead><tr><th>Official</th><th>In the mod</th></tr></thead>
+                  <tbody>
+                    <tr><td>Pyra / Mythra</td><td>Homura / Hikari</td></tr>
+                    <tr><td>Jin / Malos / Amalthus</td><td>Shin / Metsu / Marubeni</td></tr>
+                    <tr><td>Mòrag / Brighid / Pandoria</td><td>Meleph / Kagutsuchi / Saika</td></tr>
+                    <tr><td>Dromarch / Poppi / Azurda</td><td>Byakko / Hana / Seiryu</td></tr>
+                    <tr><td>Alrest / Torna / Elysium</td><td>Alst / Iira / Eden</td></tr>
+                    <tr><td>Mor Ardain / Gormott / Uraya / Indol</td><td>Superbia / Gula / Invidia / Acedia</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="dialogue-examples">
+                <h4><span class="badge-diamond" aria-hidden="true"></span>DIALOGUE EXAMPLES</h4>
+                <blockquote>“Shin-sama! Someday, you have to teach me how to cook!”</blockquote>
+                <blockquote>“Rescue Nia and Byakko from the Divine Beast battleship.”</blockquote>
+                <blockquote>“Hana’s technique is starting to look great, meh!”</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="details-head">
+            <span class="badge-diamond" aria-hidden="true"></span>
+            <h3>PORT FEATURES</h3>
+          </div>
+          <ul>
+            <li class="is-featured">Included language mod: Latin American Spanish retranslation with original Japanese names, closer to the Japanese version</li>
+            <li>4K at 60 FPS</li>
+            <li>NVIDIA DLSS 4 and AMD FSR 3.1</li>
+            <li>Smooth gameplay, without stutter</li>
+            <li>In-game options menu</li>
+            <li>Save editor: currency, Core Crystals, and Overdrive Protocols</li>
+            <li>Save manager: back up, restore, and import</li>
+            <li>Mod manager</li>
+            <li>Easy installer with a desktop shortcut</li>
+            <li>Automatic updates</li>
+            <li>Requires your own copy of the game</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- XC3 — Deep Violet Glass + Vivid Ouroboros Orange Installer Theme -->
+    <section class="game-section game-xc3 layout-right" id="xc3" data-theme="xc3" style="--scene:url('assets/xc3-bg-clean.png')">
+      <div class="section-bg" aria-hidden="true"></div>
+      <div class="section-wash" aria-hidden="true"></div>
+      <div class="section-shell">
+        <div class="section-header-bar reveal">
+          <div class="section-index">04 <span>/ 04</span></div>
+          <div class="installer-chip">
+            <span class="chip-dot" aria-hidden="true"></span>
+            <span>XENOBLADE CHRONICLES 3</span>
+          </div>
+        </div>
+
+        <div class="game-hero-grid">
+          <div class="game-art reveal">
+            <div class="logo-aura" aria-hidden="true"></div>
+            <img src="assets/xc3-logo.png" alt="Xenoblade Chronicles 3 — XC3 port logo" loading="lazy">
+          </div>
+
+          <div class="game-copy glass-panel reveal">
+            <div class="desc-badge">
+              <span class="badge-diamond" aria-hidden="true"></span>
+              <span data-i18n="xc3Eyebrow">THE FATE OF AIONIOS</span>
+            </div>
+            <h2 data-i18n="xc3Title">THE FUTURE<br><em>IS IN YOUR HANDS.</em></h2>
+            <p class="game-lede" data-i18n="xc3Copy">Six lives, two nations, and a future waiting to be changed. Bring your team together and challenge the endless now.</p>
+            <div class="game-tags">
+              <span class="tag-pill">4K NATIVE</span>
+              <span class="tag-pill">60 FPS</span>
+              <span class="tag-pill">LINUX · WINDOWS</span>
+              <span class="tag-pill is-highlight" data-i18n="langModTag">✦ LANGUAGE MOD INCLUDED</span>
+            </div>
+            <div class="download-actions" data-repo="leitoga/XC3-PC-PORT">
+              <a class="dl-btn dl-linux" href="https://github.com/leitoga/XC3-PC-PORT/releases/latest" target="_blank" rel="noopener noreferrer" data-platform="linux">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadLinux">Download for Linux</span>
+                  <span class="dl-sub" data-release-meta data-i18n="latestRelease">Latest release</span>
+                </span>
+              </a>
+              <a class="dl-btn dl-windows is-soon" href="#xc3" aria-disabled="true" data-platform="windows">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5zm8.6-1.3L21 3v8.5h-9.4V4.2zM3 12.6h7.5v7.1L3 18.6v-6zm8.6 0H21V21l-9.4-1.3v-7.1z"/></svg>
+                <span class="dl-text">
+                  <span class="dl-label" data-i18n="downloadWindows">Download for Windows</span>
+                  <span class="dl-sub" data-release-meta data-i18n="comingSoon">Coming soon</span>
+                </span>
+              </a>
+            </div>
+            <a class="secondary-link" href="#features">
+              <span data-i18n="discoverFeatures">Discover the features</span>
+              <b aria-hidden="true">↗</b>
+            </a>
+          </div>
+        </div>
+
+        <div class="game-details glass-panel reveal" data-i18n="xc3Details">
+          <div class="lang-mod-spotlight">
+            <div class="spotlight-top">
+              <span class="spotlight-badge"><span class="badge-diamond" aria-hidden="true"></span>INCLUDED LANGUAGE MOD</span>
+              <span class="spotlight-meta">UNBURGER ES · 67,307 STRINGS</span>
+            </div>
+            <h4 class="spotlight-title">Spanish Retranslation (Unburger ES)</h4>
+            <p class="spotlight-desc">Included and auto-built in the installer: a complete Spanish retranslation of 67,307 strings based on the faithful Unburger script, restoring original Japanese character names and terminology across the main game and DLC.</p>
+            <div class="subpanels-grid">
+              <div class="name-map">
+                <h4><span class="badge-diamond" aria-hidden="true"></span>ORIGINAL NAMES &amp; TERMS IN THE MOD</h4>
+                <table>
+                  <thead><tr><th>Official</th><th>In the mod</th></tr></thead>
+                  <tbody>
+                    <tr><td>Glimmer / Shimmer</td><td>Kagiroi / Kaguya</td></tr>
+                    <tr><td>Cammuravi / Teach / Isurd</td><td>Kamunabi / Shidou / Isurugi</td></tr>
+                    <tr><td>Juniper / Fiona / Valdi / Segiri</td><td>Yuzuriha / Mashiro / Rudi / Nagiri</td></tr>
+                    <tr><td>Ferronis / Flame Clock</td><td>Iron Giant God / Fire Clock of Life</td></tr>
+                    <tr><td>Homecoming / Six Houses</td><td>Coming-of-Age Ceremony / Six Clans</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="dialogue-examples">
+                <h4><span class="badge-diamond" aria-hidden="true"></span>DIALOGUE EXAMPLES</h4>
+                <blockquote>“Ese Dios Gigante de Hierro es bastante viejo, ¿no?”</blockquote>
+                <blockquote>“Un Dios Gigante de Hierro... ¿lo fabricaban en Origen?”</blockquote>
+                <blockquote>“Libres del Reloj de Fuego de la Vida.”</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="details-head">
+            <span class="badge-diamond" aria-hidden="true"></span>
+            <h3>PORT FEATURES</h3>
+          </div>
+          <ul>
+            <li class="is-featured">Included language mod: full Spanish retranslation (Unburger ES, 67,307 strings) faithful to the original Japanese terminology</li>
+            <li>4K at 60 FPS</li>
+            <li>NVIDIA DLSS 4 and AMD FSR 3.1</li>
+            <li>Smooth gameplay, without stutter</li>
+            <li>Expansion Pass and Future Redeemed included</li>
+            <li>In-game options menu</li>
+            <li>Save manager: back up, restore, and import</li>
+            <li>Mod manager</li>
+            <li>Easy installer with a desktop shortcut</li>
+            <li>Automatic updates</li>
+            <li>Requires your own copy of the game</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features" data-theme="features">
+      <div class="section-shell">
+        <div class="features-head reveal">
+          <p class="eyebrow">
+            <span class="badge-diamond" aria-hidden="true"></span>
+            <span data-i18n="featuresEyebrow">YOUR GAME, YOUR WAY</span>
+          </p>
+          <h2 data-i18n="featuresTitle">BUILT FOR<br><em>THE NEXT PLAYTHROUGH.</em></h2>
+          <p class="features-intro" data-i18n="featuresIntro">A desktop experience made to be part of every adventure.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal" style="--card-accent:#00E5FF;--card-rgb:0,229,255">
+            <span class="feature-number">01</span>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>4K · 60 FPS</h3>
+            <p data-i18n="featureResolution">4K resolution and smooth gameplay at 60 frames per second.</p>
+            <span class="feature-rule"></span>
+          </article>
+
+          <article class="feature-card reveal" style="--card-accent:#1CE8B5;--card-rgb:28,232,181">
+            <span class="feature-number">02</span>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>
+            </div>
+            <h3>LINUX + WINDOWS</h3>
+            <p data-i18n="featureSystems">Choose your system. Your adventures are ready for desktop.</p>
+            <span class="feature-rule"></span>
+          </article>
+
+          <article class="feature-card reveal" style="--card-accent:#FF4254;--card-rgb:255,66,84">
+            <span class="feature-number">03</span>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+            </div>
+            <h3 data-i18n="featureSaves">SAVE MANAGER</h3>
+            <p data-i18n="featureSavesCopy">Organize, back up, and restore your saves with ease.</p>
+            <span class="feature-rule"></span>
+          </article>
+
+          <article class="feature-card reveal" style="--card-accent:#ED7B17;--card-rgb:237,123,23">
+            <span class="feature-number">04</span>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h3 data-i18n="featureMods">MOD MANAGER</h3>
+            <p data-i18n="featureModsCopy">Manage your mods and customize your experience in one place.</p>
+            <span class="feature-rule"></span>
+          </article>
+        </div>
+
+        <div class="features-footer reveal">
+          <span class="footer-orb" aria-hidden="true"></span>
+          <p data-i18n="footerLine">FOUR WORLDS. INFINITE WAYS TO EXPLORE.</p>
+          <a class="back-top-pill" href="#home">
+            <span data-i18n="backToTop">Back to top</span>
+            <span aria-hidden="true">↑</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="wordmark" href="#home">
+      <span class="wordmark-mark" aria-hidden="true"><span>X</span></span>
+      <span class="wordmark-text">XENOBLADE <b>PC PORTS</b></span>
+    </a>
+    <span class="footer-credit" data-i18n="fanProject">A fan project, made for fans</span>
+    <a class="footer-home" href="#home" data-i18n="homeLink">HOME ↑</a>
+  </footer>
+
+  <!-- Full-resolution Lightbox for uncropped gallery inspection -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
