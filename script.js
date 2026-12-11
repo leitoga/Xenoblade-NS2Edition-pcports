@@ -359,16 +359,26 @@ async function hydrateReleaseDownloads() {
         }
       }
 
-      if (winBtn && winAsset) {
-        winBtn.href = winAsset.browser_download_url;
-        winBtn.setAttribute('download', winAsset.name);
+      if (winBtn) {
+        if (winAsset) {
+          winBtn.href = winAsset.browser_download_url;
+          winBtn.setAttribute('download', winAsset.name);
+        } else if (release.html_url) {
+          winBtn.href = release.html_url;
+        }
         winBtn.setAttribute('target', '_blank');
         winBtn.setAttribute('rel', 'noopener noreferrer');
         winBtn.classList.remove('is-soon');
         winBtn.removeAttribute('aria-disabled');
         const meta = winBtn.querySelector('[data-release-meta]');
         if (meta && tag) {
-          const ext = /\.exe$/i.test(winAsset.name) ? ' · .exe' : /\.msi$/i.test(winAsset.name) ? ' · .msi' : '';
+          const ext = winAsset && /\.exe$/i.test(winAsset.name)
+            ? ' · .exe'
+            : winAsset && /\.msi$/i.test(winAsset.name)
+              ? ' · .msi'
+              : winAsset && /\.zip$/i.test(winAsset.name)
+                ? ' · .zip'
+                : '';
           meta.textContent = `${tag}${ext}`;
           meta.dataset.releaseLabel = '1';
         }
