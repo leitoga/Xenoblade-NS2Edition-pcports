@@ -389,4 +389,5 @@ async function hydrateReleaseDownloads() {
   }));
 }
 
+setLanguage('es');
 hydrateReleaseDownloads();
